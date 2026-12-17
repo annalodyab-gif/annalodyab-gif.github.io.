@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio karya, pembelajaran, dan eksplorasi Britney Anna Lodya.">
+  <meta name="theme-color" content="#101c35">
+  <title>Britney Anna Lodya | Personal Portfolio</title>
+  <style>
+    :root{--navy:#101c35;--navy2:#1b2d50;--gold:#c7a96b;--ink:#20283a;--muted:#687386;--paper:#f7f8fb;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .nav{position:sticky;top:0;z-index:5;background:rgba(16,28,53,.96);backdrop-filter:blur(10px);color:white}
+    .nav-inner{max-width:1080px;margin:auto;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-weight:750;letter-spacing:.08em;font-size:.9rem}.links{display:flex;gap:22px;font-size:.88rem;color:#e4e8f0}
+    .hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:white;padding:100px 24px 105px}
+    .hero-inner{max-width:1080px;margin:auto}.eyebrow{color:#e0c994;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;font-weight:700}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.08;letter-spacing:-.045em;margin:18px 0}
+    .hero p{max-width:650px;color:#d7deeb;font-size:1.12rem}
+    .tag{display:inline-block;border:1px solid rgba(224,201,148,.55);color:#f0ddb2;padding:8px 13px;border-radius:30px;font-size:.82rem;margin:20px 8px 0 0}
+    main{max-width:1080px;margin:auto;padding:0 24px}.section{padding:68px 0;border-bottom:1px solid #e5e8ef}
+    .section-label{color:#a18245;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:800}
+    h2{font-size:2rem;line-height:1.2;color:var(--navy);margin:9px 0 18px}
+    .lead{max-width:760px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+    .card{background:white;border:1px solid #e8ebf1;border-radius:16px;padding:24px;box-shadow:0 8px 28px rgba(16,28,53,.04)}
+    .card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+    .meta{font-size:.8rem;color:#9a7b40;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+    .note{background:#fffaf0;border-left:3px solid var(--gold);padding:16px 18px;border-radius:8px;color:#65583f;font-size:.9rem;margin-top:22px}
+    footer{background:var(--navy);color:#d7deeb;padding:30px 24px;text-align:center;font-size:.85rem}
+    @media(max-width:650px){.nav-inner{align-items:flex-start;flex-direction:column}.links{gap:14px;flex-wrap:wrap}.hero{padding:75px 24px}.grid{grid-template-columns:1fr}.section{padding:52px 0}}
+  </style>
+</head>
+<body>
+  <nav class="nav"><div class="nav-inner">
+    <a class="brand" href="#home">BRITNEY ANNA LODYA</a>
+    <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#interests">Interests</a></div>
+  </div></nav>
+
+  <header class="hero" id="home"><div class="hero-inner">
+    <div class="eyebrow">Personal Portfolio</div>
+    <h1>Britney Anna<br>Lodya.</h1>
+    <p>A young learner exploring ideas across technology, science, education, and other fields through curiosity, creativity, and continuous learning.</p>
+    <span class="tag">Multidisciplinary Learning</span><span class="tag">Technology</span><span class="tag">Creative Thinking</span>
+  </div></header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="section-label">01 / About</div><h2>Learning through curiosity.</h2>
+      <p class="lead">Britney Anna Lodya is a student with interests in science, technology, law, and education. This portfolio documents learning experiences, independent projects, and ideas as they develop over time.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-label">02 / Featured project</div><h2>Multihander Helper</h2>
+      <div class="card">
+        <div class="meta">Assistive technology · Independent project</div>
+        <h3>Multihander Helper</h3>
+        <p>A project intended to support communication accessibility through camera-based hand-gesture recognition and automatic voice output. Developed using Python and HTML, with an approximately six-month development period beginning in March 2026.</p>
+        <div class="note">Project description is based on the developer's account. Specific supported sign languages, recognition accuracy, and testing results should be documented only after verification.</div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="section-label">03 / Areas of interest</div><h2>Exploring across disciplines.</h2>
+      <div class="grid">
+        <article class="card"><h3>Science & Research</h3><p>Exploring questions, evidence, and ways to understand the world.</p></article>
+        <article class="card"><h3>Technology</h3><p>Learning programming and exploring technology for practical, inclusive solutions.</p></article>
+        <article class="card"><h3>Law & Society</h3><p>Developing an interest in law, social questions, and critical thinking.</p></article>
+        <article class="card"><h3>Education</h3><p>Building knowledge through learning, projects, and sharing ideas.</p></article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-label">04 / Portfolio note</div><h2>A work in progress.</h2>
+      <p class="lead">This portfolio will grow as new projects, learning experiences, and verified achievements are added.</p>
+    </section>
+  </main>
+  <footer>© 2026 Britney Anna Lodya · Personal learning portfolio</footer>
+</body>
+</html>
